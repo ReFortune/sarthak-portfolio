@@ -17,7 +17,7 @@ const W = 66;
 const H = 41;
 const COLOUR: Record<string, RGB> = { sim: TONE.ice, sw: TONE.bone, hw: TONE.amber, sys: TONE.laser };
 
-const SHORT: Record<string, string> = { sim: "SIMULATION", sw: "SOFTWARE", hw: "HARDWARE", sys: "SYSTEMS" };
+const SHORT: Record<string, string> = { sim: "Simulation", sw: "Software", hw: "Hardware", sys: "Systems" };
 
 const place = (s: Star, z: number): V3 => [((s.x - 500) / 1000) * W, ((300 - s.y) / 600) * H, z];
 
@@ -147,7 +147,7 @@ export function createConstellation(ctx: ClusterContext): Cluster {
       });
       const gapOf = (a: string, b: string) => Math.abs(heads.find((h) => h.c.id === a)!.sx - heads.find((h) => h.c.id === b)!.sx);
       const tight = Math.min(gapOf("sim", "sw"), gapOf("hw", "sys")) < 250;
-      for (const h of heads) push(`cl-${h.c.id}`, tight ? SHORT[h.c.id] : h.c.name.toUpperCase(), [h.cx, h.off, 0], "top", "cluster", false, SHORT[h.c.id]);
+      for (const h of heads) push(`cl-${h.c.id}`, tight ? SHORT[h.c.id] : h.c.name, [h.cx, h.off, 0], "top", "cluster", false, SHORT[h.c.id]);
       for (const s of STARS) {
         const side = s.a === "r" ? "right" : s.a === "l" ? "left" : s.a === "t" ? "top" : "bottom";
         const k = named.get(s.id) ?? 1;

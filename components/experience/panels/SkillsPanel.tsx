@@ -40,7 +40,7 @@ export default function SkillsPanel() {
                 <span className="h-title text-[1.02rem]">{c.name}</span>
                 <span className={`label tnum transition-colors ${on ? "!text-laser" : "text-laser"}`}>{String(c.skills.length).padStart(2, "0")}</span>
               </span>
-              <span className="serif block text-[0.95rem] leading-tight text-bone-dim">{c.blurb}</span>
+              <span className="block text-[0.95rem] leading-tight text-bone-dim">{c.blurb}</span>
             </button>
             <ul className="mt-2 flex flex-wrap gap-1">
               {c.skills.map((s) => (

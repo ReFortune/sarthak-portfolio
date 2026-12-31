@@ -21,7 +21,7 @@ export default function Experience() {
           label="Experience"
           title={
             <>
-              Flight <span className="serif">log</span>
+              Flight log
             </>
           }
           lede="Two internships, one through-line: make the measurement trustworthy, then make the machine that depends on it reliable."
@@ -48,7 +48,7 @@ export default function Experience() {
                   <div key={m.label} className="bg-ink p-4 md:p-6">
                     <p className="h-display flex items-baseline gap-1.5 text-[clamp(2.2rem,4.4vw,4.6rem)]">
                       <CountUp to={m.to} />
-                      <span className="serif text-[0.42em] normal-case text-bone-dim">{m.unit}</span>
+                      <span className="text-[0.42em] normal-case text-bone-dim">{m.unit}</span>
                     </p>
                     <p className="label mt-3">{m.label}</p>
                   </div>
@@ -105,7 +105,7 @@ export default function Experience() {
               <div>
                 <p className="label mb-3">Interactive · first principles</p>
                 <h5 className="h-title text-[clamp(1.7rem,3.4vw,3rem)]">
-                  Run the <span className="serif">trade study</span>
+                  Run the trade study
                 </h5>
               </div>
               <p className="lede max-w-xl !text-[1rem]">
@@ -216,7 +216,7 @@ function ProjectHead({ n, intro }: { n: string; intro: ProjectIntro }) {
       <div className="mt-6 grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-10">
         <SplitReveal as="h4" className="h-display text-[clamp(2.1rem,5vw,4.75rem)] !leading-[0.94] lg:col-span-7">
           <>
-            {intro.title} <span className="serif">{intro.accent}</span>
+            {intro.title} {intro.accent}
           </>
         </SplitReveal>
         <p className="lede lg:col-span-5">{intro.lede}</p>
@@ -248,7 +248,7 @@ function ProjectBlock({ stream, n }: { stream: Stream; n: string }) {
               <div>
                 <p className="label mb-3">{stream.demo.eyebrow}</p>
                 <h5 className="h-title text-[clamp(1.7rem,3.4vw,3rem)]">
-                  {stream.demo.title} <span className="serif">{stream.demo.accent}</span>
+                  {stream.demo.title} {stream.demo.accent}
                 </h5>
               </div>
               <p className="lede max-w-xl !text-[1rem]">{stream.demo.lede}</p>

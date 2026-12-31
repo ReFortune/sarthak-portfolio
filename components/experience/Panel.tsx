@@ -302,7 +302,8 @@ export default function Panel() {
   }, [ins, sheet]);
 
   if (!ins) return null;
-  if (dock) return ins.bare ? <Dock ins={ins} /> : folded && !sheet ? <Tab ins={ins} /> : <Dock ins={ins} />;
+  // (keyed: the two frames are different elements, and a jump from one to the other has to show the new one)
+  if (dock) return ins.bare ? <Dock key="bare" ins={ins} /> : folded && !sheet ? <Tab ins={ins} /> : <Dock key="dock" ins={ins} />;
   if (ins.bare) return null;
   return sheet ? <Sheet ins={ins} /> : <Bar ins={ins} />;
 }

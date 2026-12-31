@@ -16,7 +16,7 @@ export default function Profile() {
           label="About"
           title={
             <>
-              Hello, I’m <span className="serif">Sarthak.</span>
+              Hello, I’m Sarthak.
             </>
           }
         />
@@ -25,7 +25,7 @@ export default function Profile() {
           <div className="lg:col-span-7">
             <ScrubText className="text-[clamp(1.75rem,3.5vw,3.6rem)] font-[560] leading-[1.12] tracking-[-0.025em] text-bone">
               I design the instruments, systems and teams that let us{" "}
-              <span className="serif">measure other worlds</span>, from a 40 km balloon to orbit around Mars.
+              measure other worlds, from a 40 km balloon to orbit around Mars.
             </ScrubText>
           </div>
 

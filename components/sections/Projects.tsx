@@ -14,7 +14,7 @@ export default function Projects() {
           label="Projects"
           title={
             <>
-              Selected <span className="serif">missions</span>
+              Selected missions
             </>
           }
           lede={`${capitalize(countWord(projects.length))} projects I scoped, built and verified — from a balloon-borne sky photometer to a Mars orbiter, an ocean spectrometer, a research rover, a mission-planning tool and a hospital robot.`}

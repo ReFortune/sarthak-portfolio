@@ -11,7 +11,7 @@ import type { Exhibit, ExhibitContext } from "./common";
 
 export type RoverPose = { x: number; y: number; z: number; heading: number };
 
-const MODES = ["LIDAR", "STEREO", "MONOCULAR"] as const;
+const MODES = ["LiDAR", "Stereo", "Monocular"] as const;
 const PERIOD = 2.8;
 const REACH = 6.8;
 

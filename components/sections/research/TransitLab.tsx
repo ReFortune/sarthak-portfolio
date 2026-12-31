@@ -66,7 +66,7 @@ export default function TransitLab() {
       sx.strokeStyle = "rgba(236,231,219,0.10)"; sx.setLineDash([3, 5]);
       sx.beginPath(); sx.moveTo(sw * 0.06, y0); sx.lineTo(sw * 0.94, y0); sx.stroke(); sx.setLineDash([]);
       // scale bar: Jupiter radius for context (0.989 R_J planet)
-      sx.fillStyle = "rgba(163,160,148,0.9)"; sx.font = "11px var(--font-mono), monospace"; sx.textAlign = "left";
+      sx.fillStyle = "rgba(163,160,148,0.9)"; sx.font = `11px ${getComputedStyle(sx.canvas).fontFamily}`; sx.textAlign = "left";
       sx.fillText("HAT-P-18 · K2 dwarf", sw * 0.06, sh * 0.1);
       sx.fillText("b · planet", px - rp, y0 + rp + 16);
     };
@@ -84,7 +84,7 @@ export default function TransitLab() {
       cx.fillRect(X(C.egressStart), T, X(C.egressEnd) - X(C.egressStart), h);
       // grid
       cx.strokeStyle = "rgba(236,231,219,0.08)"; cx.lineWidth = 1;
-      cx.font = "11px var(--font-mono), monospace"; cx.fillStyle = "rgba(163,160,148,0.9)"; cx.textAlign = "right";
+      cx.font = `11px ${getComputedStyle(cx.canvas).fontFamily}`; cx.fillStyle = "rgba(163,160,148,0.9)"; cx.textAlign = "right";
       for (const v of [0.97, 0.98, 0.99, 1.0, 1.01]) { cx.beginPath(); cx.moveTo(L, Y(v)); cx.lineTo(L + w, Y(v)); cx.stroke(); cx.fillText(v.toFixed(2), L - 7, Y(v) + 3); }
       cx.textAlign = "center";
       for (const i of [0, 100, 200, 300, 400, 500, 600, 700]) { cx.beginPath(); cx.moveTo(X(i), T); cx.lineTo(X(i), T + h); cx.stroke(); cx.fillText(String(i), X(i), T + h + 15); }
@@ -95,8 +95,8 @@ export default function TransitLab() {
       [C.ingressStart, C.ingressEnd, C.egressStart, C.egressEnd].forEach((i) => { cx.beginPath(); cx.moveTo(X(i), T); cx.lineTo(X(i), T + h); cx.stroke(); });
       cx.setLineDash([]);
       cx.fillStyle = "rgba(255,91,46,0.85)"; cx.textAlign = "center";
-      cx.fillText("INGRESS", X((C.ingressStart + C.ingressEnd) / 2), T + 11);
-      cx.fillText("EGRESS", X((C.egressStart + C.egressEnd) / 2), T + 11);
+      cx.fillText("Ingress", X((C.ingressStart + C.ingressEnd) / 2), T + 11);
+      cx.fillText("Egress", X((C.egressStart + C.egressEnd) / 2), T + 11);
       // data points: revealed ones bright, the rest faint
       for (let i = 0; i < N; i++) {
         cx.fillStyle = i <= f ? "rgba(169,216,255,0.95)" : "rgba(169,216,255,0.16)";
@@ -173,7 +173,7 @@ export default function TransitLab() {
       <div className="relative bg-ink-2">
         <canvas ref={stage} className="block h-[15rem] w-full sm:h-[17rem]" role="img" aria-label="A planet silhouette crossing the face of a star during transit" />
         <dl className="pointer-events-none absolute right-4 top-4 space-y-2 text-right">
-          <div><dt className="label">Frame</dt><dd className="h-display text-[1.5rem] leading-none tnum">{String(f + 1).padStart(3, "0")}<span className="serif text-[0.6em] text-bone-dim"> / {N}</span></dd></div>
+          <div><dt className="label">Frame</dt><dd className="h-display text-[1.5rem] leading-none tnum">{String(f + 1).padStart(3, "0")}<span className="text-[0.6em] text-bone-dim"> / {N}</span></dd></div>
           <div><dt className="label">Elapsed</dt><dd className="mono tnum text-[0.85rem]">T+ {clock(f)}</dd></div>
           <div><dt className="label">Flux</dt><dd className="mono tnum text-[0.85rem] text-laser">{flux.toFixed(4)}</dd></div>
         </dl>

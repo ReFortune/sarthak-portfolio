@@ -116,7 +116,7 @@ export default function Preloader() {
       <div ref={content} className="absolute inset-0 flex flex-col justify-between p-[var(--gutter)]">
         <div className="flex items-start justify-between">
           <p className="label label-strong">
-            Sarthak <span className="serif lowercase">Sahai</span>
+            Sarthak Sahai
           </p>
           <p className="label">Portfolio · 2026</p>
         </div>
@@ -129,7 +129,7 @@ export default function Preloader() {
             </p>
             <p className="h-display tnum text-[clamp(5.5rem,24vw,20rem)] leading-[0.78]">
               <span ref={num}>000</span>
-              <span className="serif align-top text-[0.28em] text-laser">%</span>
+              <span className="align-top text-[0.28em] text-laser">%</span>
             </p>
           </div>
           <p className="label hidden max-w-[16rem] text-right sm:block">

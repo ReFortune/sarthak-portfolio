@@ -69,8 +69,8 @@ export function createNova(ctx: ExhibitContext): Exhibit {
     S,
     pick: { center: [0, 3.2, 0], radius: 3.4 },
     callouts: [
-      { id: "nova-alt", text: "40 KM", at: [RULER_X, 6.0, 0], side: "right" },
-      { id: "nova-payload", text: "< 500 G", at: [0.3, 1.2, 0.2], side: "right" },
+      { id: "nova-alt", text: "40 km", at: [RULER_X, 6.0, 0], side: "right" },
+      { id: "nova-payload", text: "< 500 g", at: [0.3, 1.2, 0.2], side: "right" },
     ],
     tick(t) {
       const sway = Math.sin(t * 0.45) * 0.035, sway2 = Math.sin(t * 0.37 + 1) * 0.02;

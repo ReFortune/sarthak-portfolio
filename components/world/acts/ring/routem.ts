@@ -116,8 +116,8 @@ export function createRouteM(ctx: ExhibitContext): Exhibit {
     S,
     pick: { center: [0, CY, 0], radius: 3.4 },
     callouts: [
-      { id: "routem-base", text: "STEREO BASELINE", at: [0, CY + ORBIT * 0.78, 0], side: "right" },
-      { id: "routem-res", text: "≤ 1 M / PIXEL", at: [pcenter.x, pcenter.y - 0.6, pcenter.z], side: "left" },
+      { id: "routem-base", text: "Stereo baseline", at: [0, CY + ORBIT * 0.78, 0], side: "right" },
+      { id: "routem-res", text: "≤ 1 m / pixel", at: [pcenter.x, pcenter.y - 0.6, pcenter.z], side: "left" },
     ],
     tick(t) {
       planet.points.rotation.y = t * 0.1;

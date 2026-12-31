@@ -13,7 +13,7 @@ export default function Resume() {
           label="Résumé"
           title={
             <>
-              The <span className="serif">short</span> version
+              The short version
             </>
           }
         />

@@ -50,7 +50,7 @@ export default function Timeline() {
           label="Timeline"
           title={
             <>
-              Mission <span className="serif">timeline</span>
+              Mission timeline
             </>
           }
           lede={`Everything above on one axis — five years of study, two internships, two design teams, ${countWord(projects.length)} projects and a research paper, overlapping the way real schedules do.`}

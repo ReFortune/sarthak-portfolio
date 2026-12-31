@@ -37,7 +37,7 @@ export default function Toolkit() {
           label="Skills"
           title={
             <>
-              Four disciplines, <span className="serif">one system</span>
+              Four disciplines, one system
             </>
           }
           lede="The tools I reach for, grouped the way a spacecraft is: model it, build it, process its data, and keep every requirement honest. STK sits in two of them."
@@ -60,7 +60,7 @@ export default function Toolkit() {
                   <h3 className="h-title text-[1.25rem]">{c.name}</h3>
                   <span className="label tnum text-laser">{String(c.skills.length).padStart(2, "0")}</span>
                 </div>
-                <p className="serif mb-4 text-[1.05rem] leading-tight text-bone-dim">{c.blurb}</p>
+                <p className="mb-4 text-[1.05rem] leading-tight text-bone-dim">{c.blurb}</p>
                 <ul className="flex flex-wrap gap-1.5">
                   {c.skills.map((s) => (
                     <li key={s}>
@@ -141,7 +141,7 @@ export default function Toolkit() {
                 return (
                   <span
                     key={s.id}
-                    className="absolute whitespace-nowrap font-mono text-[0.7rem] uppercase tracking-[0.08em] transition-[color,opacity] duration-500 xl:text-[0.72rem]"
+                    className="absolute whitespace-nowrap text-[0.76rem] transition-[color,opacity] duration-500 xl:text-[0.72rem]"
                     style={{
                       left: `${s.x / 10}%`,
                       top: `${s.y / 6}%`,
@@ -167,7 +167,7 @@ export default function Toolkit() {
                   type="button"
                   tabIndex={-1}
                   onMouseEnter={() => setCluster(c.id)}
-                  className={`absolute font-mono text-[0.7rem] uppercase tracking-[0.12em] transition-colors ${cluster === c.id ? "text-laser" : "text-bone-mute"}`}
+                  className={`absolute text-[0.82rem] font-semibold transition-colors ${cluster === c.id ? "text-laser" : "text-bone-mute"}`}
                   style={{ left: `${c.x}%`, top: `${c.y}%`, transform: "translateY(-50%)" }}
                 >
                   {c.t}

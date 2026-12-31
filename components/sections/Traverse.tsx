@@ -28,7 +28,7 @@ const beats: Beat[] = [
   {
     title: (
       <>
-        Every route starts as <span className="serif">a surface.</span>
+        Every route starts as a surface.
       </>
     ),
     body: "At the Canadian Space Agency I characterised a LiDAR to 1 cm ranging accuracy, then traded four pushbroom configurations for Artemis 4 surface mapping.",
@@ -39,7 +39,7 @@ const beats: Beat[] = [
   {
     title: (
       <>
-        Then <span className="serif">the path</span> across it.
+        Then the path across it.
       </>
     ),
     body: "On this made-up terrain, a planner searches for the cheapest way across and keeps clear of ground steeper than its limit. At the CSA I built the front end of a rover mission-planning tool and explored new ways to plan paths.",
@@ -50,7 +50,7 @@ const beats: Beat[] = [
   {
     title: (
       <>
-        A rover <span className="serif">to drive it.</span>
+        A rover to drive it.
       </>
     ),
     body: "I lead a 9-person team building Sparrow, a reconfigurable 1:10-scale wheeled rover test platform for the Canadian Space Agency.",
@@ -61,7 +61,7 @@ const beats: Beat[] = [
   {
     title: (
       <>
-        Waypoint <span className="serif">reached.</span>
+        Waypoint reached.
       </>
     ),
     body: "From a 40 km balloon flight to a Mars orbiter design, the work is the same: measure carefully, then plan the way.",
@@ -336,7 +336,7 @@ export default function Traverse() {
                   <p className="lede mt-6 max-w-lg">{b.body}</p>
                   <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-5">
                     <p className="flex items-baseline gap-3">
-                      <span className="h-display whitespace-nowrap text-[clamp(2rem,3.6vw,3.2rem)] text-bone">{b.stat}</span>
+                      <span className="h-display normal-case whitespace-nowrap text-[clamp(2rem,3.6vw,3.2rem)] text-bone">{b.stat}</span>
                       <span className="label max-w-[12rem] !leading-snug">{b.statLabel}</span>
                     </p>
                     <TLink href={b.cta.href} label={b.cta.label} className={`btn btn--sm ${i === beats.length - 1 ? "btn--solid" : ""}`}>
@@ -369,7 +369,7 @@ export default function Traverse() {
               </div>
               <div className="flex flex-col gap-4">
                 <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                  <span className="h-display whitespace-nowrap text-[clamp(1.8rem,3vw,2.6rem)] text-bone">{b.stat}</span>
+                  <span className="h-display normal-case whitespace-nowrap text-[clamp(1.8rem,3vw,2.6rem)] text-bone">{b.stat}</span>
                   <span className="label max-w-[10rem] !leading-snug">{b.statLabel}</span>
                 </p>
                 <TLink href={b.cta.href} label={b.cta.label} className="label link inline-flex min-h-11 items-center self-start !text-bone-dim hover:!text-bone">

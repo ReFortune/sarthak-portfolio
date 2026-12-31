@@ -182,7 +182,7 @@ export default function PushbroomLab({ variant = "page" }: { variant?: "page" | 
                     activePreset === i ? "border-laser bg-laser/10" : "border-bone/15 hover:border-bone/50"
                   }`}
                 >
-                  <span className={`h-display block leading-none ${panel ? "text-[1.05rem]" : "text-[1.35rem]"}`}>{p.rate} Hz</span>
+                  <span className={`h-display normal-case block leading-none ${panel ? "text-[1.05rem]" : "text-[1.35rem]"}`}>{p.rate} Hz</span>
                   <span className={`label mt-1 block ${panel ? "!text-[0.68rem]" : ""}`}>{p.inc.toFixed(2)}°{panel ? "" : " increment"}</span>
                 </button>
               ))}
@@ -222,7 +222,7 @@ export default function PushbroomLab({ variant = "page" }: { variant?: "page" | 
                 return (
                   <li key={o.id} className="flex items-center justify-between gap-3 py-2.5 text-sm">
                     <span className="flex items-baseline gap-2.5">
-                      <span className="h-display text-base">{o.label}</span>
+                      <span className="h-display normal-case text-base">{o.label}</span>
                       <span className="label">x {o.x.toFixed(2)} m</span>
                     </span>
                     <span className="flex items-center gap-3">

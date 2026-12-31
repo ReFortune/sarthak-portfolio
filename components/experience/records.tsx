@@ -2,6 +2,7 @@
 
 import { Fragment, type ReactNode } from "react";
 import { profile } from "@/data/profile";
+import PortraitLens from "../sections/PortraitLens";
 import { aboutBeats, aboutFacts } from "@/data/about";
 import { education } from "@/data/education";
 import { experience, type Finding, type Metric } from "@/data/experience";
@@ -98,7 +99,8 @@ const FindingBlock = ({ f }: { f: Finding }) => (
 function AboutRecord() {
   return (
     <>
-      <Head eyebrow="About" title={<>Hello, I’m <span className="serif">Sarthak.</span></>} sub={`${profile.pronouns} · ${profile.school}`} />
+      <Head eyebrow="About" title={<>Hello, I’m Sarthak.</>} sub={`${profile.pronouns} · ${profile.school}`} />
+      <div className="mt-6 max-w-[17rem]"><PortraitLens src="/assets/about/headshot.jpg" alt={`${profile.name} (${profile.pronouns})`} /></div>
       <p className="lede mt-6">{profile.tagline}</p>
       {aboutBeats.map((b) => (
         <article key={b.n} className="mt-8 border-t border-bone/15 pt-5">
@@ -126,7 +128,7 @@ function AboutRecord() {
 function ExperienceRecord({ id }: { id?: string }) {
   return (
     <div>
-      <Head eyebrow="Experience" title={<>Flight <span className="serif">log</span></>} sub="Two internships, in the order of the last four years." />
+      <Head eyebrow="Experience" title={<>Flight log</>} sub="Two internships, in the order of the last four years." />
       <div className="mt-10">
         {[...experience].sort((a, b) => (a.id === id ? -1 : b.id === id ? 1 : 0)).map((e) => (
           <Section key={e.id} id={e.id} title={e.org}>
@@ -176,7 +178,7 @@ function ProjectRecord({ id }: { id?: string }) {
 function LeadershipRecord({ id }: { id?: string }) {
   return (
     <div>
-      <Head eyebrow="Leadership" title={<>Leading <span className="serif">teams</span></>} sub="Design teams, a national stage, and two years of student life." />
+      <Head eyebrow="Leadership" title={<>Leading teams</>} sub="Design teams, a national stage, and two years of student life." />
       <div className="mt-10">
         {[...leadership].sort((a, b) => (a.id === id ? -1 : b.id === id ? 1 : 0)).map((l) => (
           <Section key={l.id} id={l.id} title={l.fullName ?? l.org}>
@@ -194,7 +196,7 @@ function LeadershipRecord({ id }: { id?: string }) {
 function ResearchRecord() {
   return (
     <>
-      <Head eyebrow={`Research · ${research.period}`} title={<>HAT-P-18 <span className="serif">b</span></>} sub={research.org} />
+      <Head eyebrow={`Research · ${research.period}`} title={<>HAT-P-18 b</>} sub={research.org} />
       <p className="lede mt-6">{research.title}</p>
       <Metrics
         items={[
@@ -217,7 +219,7 @@ function ResearchRecord() {
 function SkillsRecord() {
   return (
     <>
-      <Head eyebrow="Skills" title={<>The <span className="serif">toolkit</span></>} sub="Four groups, the way a spacecraft is built." />
+      <Head eyebrow="Skills" title={<>The toolkit</>} sub="Four groups, the way a spacecraft is built." />
       <div className="mt-10">
         {skillClusters.map((c) => (
           <Section key={c.id} title={c.name}>
@@ -236,7 +238,7 @@ function TimelineRecord() {
   const years = [...new Set(timeline.map((r) => r.start.slice(0, 4)))];
   return (
     <>
-      <Head eyebrow="Timeline" title={<>Every <span className="serif">date</span></>} sub="2021 → 2027" />
+      <Head eyebrow="Timeline" title={<>Every date</>} sub="2021 → 2027" />
       <div className="mt-10">
         {years.map((y) => (
           <Fragment key={y}>

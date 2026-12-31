@@ -19,7 +19,7 @@ export default function Leadership() {
           label="Leadership"
           title={
             <>
-              Leading <span className="serif">teams</span>
+              Leading teams
             </>
           }
           lede="Design teams taught me the other half of engineering: people, budgets and deadlines. Plus a national stage, a toboggan design that was reused, and two years running student life for Lassonde engineers."
@@ -80,7 +80,7 @@ export default function Leadership() {
             <Reveal className="bg-ink p-6 md:p-8" delay={0.16}>
               <p className="label mb-6">Competition</p>
               <p className="h-display text-[clamp(2.6rem,5vw,4.6rem)] leading-none">
-                20 <span className="serif text-[0.5em] normal-case text-bone-dim">ft</span>
+                20 <span className="text-[0.5em] normal-case text-bone-dim">ft</span>
               </p>
               <p className="label mt-5 max-w-[17rem] !leading-snug">
                 steel bridge, entered against engineering schools from across Canada at nationals in Moncton, NB
@@ -132,7 +132,7 @@ export default function Leadership() {
                     <div>
                       <p className="label mb-5">Press</p>
                       <p className="h-display text-[clamp(1.7rem,3vw,2.8rem)] !leading-none">
-                        Featured in a <span className="serif">CP24</span> news segment
+                        Featured in a CP24 news segment
                       </p>
                     </div>
                     <p className="label flex max-w-xs items-start gap-3 !leading-snug">
