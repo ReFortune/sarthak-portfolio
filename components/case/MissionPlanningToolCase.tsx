@@ -41,7 +41,7 @@ export default function MissionPlanningToolCase() {
         ]}
       />
 
-      <CaseSection id="brief" n="01" label="The brief" title={<>A planning tool for <span className="serif">any laptop</span></>}>
+      <CaseSection id="brief" n="01" label="The brief" title={<>A planning tool for any laptop</>}>
         <div className="grid gap-10 lg:grid-cols-12">
           <Reveal className="lg:col-span-7" selector="p" stagger={0.12}>
             <div className="space-y-6">
@@ -74,7 +74,7 @@ export default function MissionPlanningToolCase() {
         </div>
       </CaseSection>
 
-      <CaseSection id="role" n="02" label="My role" title={<>The front end, <span className="serif">and a different way to plan</span></>}>
+      <CaseSection id="role" n="02" label="My role" title={<>The front end, and a different way to plan</>}>
         <NumberedList
           items={[
             {
@@ -97,7 +97,7 @@ export default function MissionPlanningToolCase() {
         />
       </CaseSection>
 
-      <CaseSection id="planning" n="03" label="How planning works" title={<>From terrain to route, <span className="serif">in general terms</span></>}>
+      <CaseSection id="planning" n="03" label="How planning works" title={<>From terrain to route, in general terms</>}>
         <Reveal className="mb-10 max-w-3xl">
           <p className="lede">
             Most grid-based path planning comes down to three ideas. The planner at the top of this page uses all of them, on terrain that does not exist.
@@ -116,7 +116,7 @@ export default function MissionPlanningToolCase() {
         </Reveal>
       </CaseSection>
 
-      <CaseSection id="demo" n="04" label="About the demo" title={<>A small <span className="serif">illustration</span></>}>
+      <CaseSection id="demo" n="04" label="About the demo" title={<>A small illustration</>}>
         <div className="grid gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-5" selector="p" stagger={0.1}>
             <div className="space-y-6">

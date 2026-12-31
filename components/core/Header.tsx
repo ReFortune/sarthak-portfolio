@@ -131,7 +131,7 @@ export default function Header() {
             }}
           >
             <span className="h-display text-[0.95rem] tracking-[-0.01em] md:text-[1.05rem]">Sarthak</span>
-            <span className="serif -translate-y-px text-[1.2rem] md:text-[1.35rem]">Sahai</span>
+            <span className="h-display text-[0.95rem] tracking-[-0.01em] md:text-[1.05rem]">Sahai</span>
           </TLink>
 
           {/* desktop quick links — the active section is underlined, so the bar doubles as "where am I" */}

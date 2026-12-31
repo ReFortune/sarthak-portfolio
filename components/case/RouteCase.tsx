@@ -59,7 +59,7 @@ export default function RouteCase() {
         ]}
       />
 
-      <CaseSection n="01" label="The brief" title={<>Global Mars, <span className="serif">at one metre</span></>}>
+      <CaseSection n="01" label="The brief" title={<>Global Mars, at one metre</>}>
         <div className="grid gap-10 lg:grid-cols-12">
           <Reveal className="lg:col-span-7" selector="p" stagger={0.12}>
             <div className="space-y-6">
@@ -96,7 +96,7 @@ export default function RouteCase() {
         </div>
       </CaseSection>
 
-      <CaseSection n="02" label="My role" title={<>Systems &amp; <span className="serif">payload lead</span></>}>
+      <CaseSection n="02" label="My role" title={<>Systems &amp; payload lead</>}>
         <NumberedList
           items={[
             { title: "Lead the lifecycle", body: p.bullets[0] },
@@ -107,7 +107,7 @@ export default function RouteCase() {
         />
       </CaseSection>
 
-      <CaseSection n="03" label="Mission concept" title={<>From Earth orbit to <span className="serif">global map</span></>}>
+      <CaseSection n="03" label="Mission concept" title={<>From Earth orbit to global map</>}>
         <Reveal selector="li" stagger={0.09}>
           <ol className="grid gap-px bg-bone/10 sm:grid-cols-2 lg:grid-cols-3">
             {conops.map((c, i) => (
@@ -121,7 +121,7 @@ export default function RouteCase() {
         </Reveal>
       </CaseSection>
 
-      <CaseSection n="04" label="The payload" title={<>One metre, <span className="serif">from 300 km</span></>}>
+      <CaseSection n="04" label="The payload" title={<>One metre, from 300 km</>}>
         <div className="grid gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-7" selector="div[data-row]" stagger={0.06}>
             <dl className="grid gap-px bg-bone/10 sm:grid-cols-2">
@@ -146,7 +146,7 @@ export default function RouteCase() {
         </div>
       </CaseSection>
 
-      <CaseSection n="05" label="Budgets" title={<>Where the <span className="serif">$750M</span> goes</>}>
+      <CaseSection n="05" label="Budgets" title={<>Where the $750M goes</>}>
         <Reveal>
           <CostDonut />
         </Reveal>
@@ -175,11 +175,11 @@ export default function RouteCase() {
         </Reveal>
       </CaseSection>
 
-      <CaseSection n="06" label="Figures" title={<>Analysis, <span className="serif">plotted</span></>}>
+      <CaseSection n="06" label="Figures" title={<>Analysis, plotted</>}>
         <FigureGallery items={figures} />
       </CaseSection>
 
-      <CaseSection n="07" label="Documents" title={<>Read the <span className="serif">source</span></>}>
+      <CaseSection n="07" label="Documents" title={<>Read the source</>}>
         <Documents
           docs={[
             {

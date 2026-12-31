@@ -65,7 +65,7 @@ export default function ChironCase() {
         ]}
       />
 
-      <CaseSection n="01" label="The brief" title={<>One pill box, <span className="serif">right room</span></>}>
+      <CaseSection n="01" label="The brief" title={<>One pill box, right room</>}>
         <div className="grid gap-10 lg:grid-cols-12">
           <Reveal className="lg:col-span-7" selector="p" stagger={0.12}>
             <div className="space-y-6">
@@ -112,7 +112,7 @@ export default function ChironCase() {
         </Reveal>
       </CaseSection>
 
-      <CaseSection n="02" label="My role" title={<>Mechanical &amp; <span className="serif">electro-mechanical lead</span></>}>
+      <CaseSection n="02" label="My role" title={<>Mechanical &amp; electro-mechanical lead</>}>
         <NumberedList
           items={[
             { title: "Lead the mechanics", body: p.bullets[0] },
@@ -124,7 +124,7 @@ export default function ChironCase() {
         />
       </CaseSection>
 
-      <CaseSection n="03" label="Concept trade" title={<>Four ways to release <span className="serif">one box</span></>}>
+      <CaseSection n="03" label="Concept trade" title={<>Four ways to release one box</>}>
         <Reveal selector="[data-concept]" stagger={0.1}>
           <div className="grid gap-px bg-bone/10 md:grid-cols-2 lg:grid-cols-4">
             {concepts.map((c) => (
@@ -134,7 +134,7 @@ export default function ChironCase() {
                   <span aria-hidden="true" className={c.ok ? "text-laser" : "text-bone-mute"}>{c.ok ? "●" : "✕"}</span>
                 </p>
                 <h3 className="h-display mb-3 text-[clamp(1.4rem,2vw,1.9rem)] !leading-[1]">{c.k}</h3>
-                <p className="serif mb-5 text-[1.05rem] leading-tight text-bone-dim">{c.v}</p>
+                <p className="mb-5 text-[1.05rem] leading-tight text-bone-dim">{c.v}</p>
                 <p className="body mt-auto text-[0.92rem]">{c.why}</p>
                 {c.ok && <span className="absolute inset-x-0 top-0 h-px bg-laser" />}
               </div>
@@ -143,7 +143,7 @@ export default function ChironCase() {
         </Reveal>
       </CaseSection>
 
-      <CaseSection n="04" label="The mechanism" title={<>Matching pitch to <span className="serif">pill box</span></>}>
+      <CaseSection n="04" label="The mechanism" title={<>Matching pitch to pill box</>}>
         <div className="grid gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-7" selector="[data-spec]" stagger={0.06}>
             <dl className="grid gap-px bg-bone/10 sm:grid-cols-2">
@@ -169,7 +169,7 @@ export default function ChironCase() {
         </div>
       </CaseSection>
 
-      <CaseSection n="05" label="Budget" title={<>Inside the <span className="serif">$300 cap</span></>}>
+      <CaseSection n="05" label="Budget" title={<>Inside the $300 cap</>}>
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-7">
             <p className="label mb-5 flex items-center justify-between">
@@ -194,7 +194,7 @@ export default function ChironCase() {
           <Reveal className="lg:col-span-5" delay={0.1}>
             <div className="border border-bone/15 p-7">
               <p className="label mb-5">Budget used</p>
-              <p className="h-display text-[clamp(3rem,6vw,5.4rem)] leading-none tnum">67<span className="serif text-[0.5em] normal-case text-bone-dim">%</span></p>
+              <p className="h-display text-[clamp(3rem,6vw,5.4rem)] leading-none tnum">67<span className="text-[0.5em] normal-case text-bone-dim">%</span></p>
               <span className="relative mt-6 block h-2 bg-bone/10"><span className="absolute inset-y-0 left-0 w-[67%] bg-laser" /></span>
               <p className="label mt-4 !normal-case !tracking-normal">About $200 of the $300 cap, per the project’s final report.</p>
             </div>
@@ -202,7 +202,7 @@ export default function ChironCase() {
         </div>
       </CaseSection>
 
-      <CaseSection n="06" label="Results" title={<>What worked, <span className="serif">and what comes next</span></>}>
+      <CaseSection n="06" label="Results" title={<>What worked, and what comes next</>}>
         <div className="grid gap-10 lg:grid-cols-12">
           <Reveal className="lg:col-span-5" selector="p" stagger={0.12}>
             <div className="space-y-6">
@@ -233,11 +233,11 @@ export default function ChironCase() {
         </div>
       </CaseSection>
 
-      <CaseSection n="07" label="Figures" title={<>On the <span className="serif">bench</span></>}>
+      <CaseSection n="07" label="Figures" title={<>On the bench</>}>
         <FigureGallery items={figures} />
       </CaseSection>
 
-      <CaseSection n="08" label="Documents" title={<>Read the <span className="serif">source</span></>}>
+      <CaseSection n="08" label="Documents" title={<>Read the source</>}>
         <Documents
           docs={[
             {

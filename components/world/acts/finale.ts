@@ -138,7 +138,7 @@ export function createFinale(ctx: ActContext): Act {
       const cs = camS;
       for (const g of layout.yearGates) {
         const d = g.s - cs;
-        if (d < -4 || d > 62) continue;
+        if (d < -4 || d > 36) continue;
         const gate = layout.gates.find((a) => a.id === `year-${g.year}`)!;
         v.set(gate.pos.x, gate.pos.y + 10.2, gate.pos.z);
         const s = project(v);
@@ -151,7 +151,7 @@ export function createFinale(ctx: ActContext): Act {
           visible: s.visible,
           kind: "year",
           side: "top",
-          alpha: smoothstep(62, 30, d) * smoothstep(-4, 4, d),
+          alpha: smoothstep(36, 22, d) * smoothstep(-4, 4, d),
         });
       }
       if (focusRow) {
@@ -165,7 +165,7 @@ export function createFinale(ctx: ActContext): Act {
           if (d > -8 && d < 120) out.push({ id: `tl-${row.r.id}`, text: row.r.label, x: s.x, y: s.y, visible: s.visible, side: row.side < 0 ? "left" : "right", alpha: smoothstep(120, 80, d) * smoothstep(-8, 0, d) });
         }
       }
-      for (const row of labelRows) {
+      for (const row of focusRow ? labelRows : []) {
         if (row.r.id === focusRow) continue;
         const d = row.s0 - cs;
         if (d < 2 || d > 34) continue;

@@ -47,25 +47,25 @@ export function PsdChart() {
         {[0, 0.01, 0.02, 0.03, 0.04, 0.05].map((v) => (
           <g key={v}>
             <line x1={L} y1={y(v)} x2={W - R} y2={y(v)} stroke="rgb(236 231 219)" strokeOpacity={v === 0 ? 0.35 : 0.08} />
-            <text x={L - 10} y={y(v) + 3.5} textAnchor="end" fill="rgb(163 160 148)" fontFamily="var(--font-mono)" fontSize="10.5">{v.toFixed(2)}</text>
+            <text x={L - 10} y={y(v) + 3.5} textAnchor="end" fill="rgb(163 160 148)" fontFamily="var(--font-display)" fontSize="10.5">{v.toFixed(2)}</text>
           </g>
         ))}
         {[0, 500, 1000, 1500, 2000].map((f) => (
           <g key={f}>
             <line x1={x(f)} y1={T} x2={x(f)} y2={H - B} stroke="rgb(236 231 219)" strokeOpacity="0.06" />
-            <text x={x(f)} y={H - B + 18} textAnchor="middle" fill="rgb(163 160 148)" fontFamily="var(--font-mono)" fontSize="10.5">{f}</text>
+            <text x={x(f)} y={H - B + 18} textAnchor="middle" fill="rgb(163 160 148)" fontFamily="var(--font-display)" fontSize="10.5">{f}</text>
           </g>
         ))}
-        <text x={W - R} y={H - 8} textAnchor="end" fill="rgb(163 160 148)" fontFamily="var(--font-mono)" fontSize="10.5" letterSpacing="1">FREQUENCY (Hz)</text>
-        <text x={12} y={T - 6} fill="rgb(163 160 148)" fontFamily="var(--font-mono)" fontSize="10.5" letterSpacing="1">PSD (g²/Hz)</text>
+        <text x={W - R} y={H - 8} textAnchor="end" fill="rgb(163 160 148)" fontFamily="var(--font-display)" fontSize="10.5" letterSpacing="1">Frequency (Hz)</text>
+        <text x={12} y={T - 12} fill="rgb(163 160 148)" fontFamily="var(--font-display)" fontSize="10.5" letterSpacing="1">PSD (g²/Hz)</text>
         <path data-fill d={area} fill="url(#psd-fill)" />
         <path data-line d={line} fill="none" stroke="rgb(255 120 80)" strokeWidth="2.2" strokeLinejoin="round" />
         {PSD.map(([f, p]) => (
           <circle key={f} data-pt cx={x(f)} cy={y(p)} r="3.6" fill="rgb(11 13 19)" stroke="rgb(255 120 80)" strokeWidth="1.6" />
         ))}
-        <g fontFamily="var(--font-mono)" fontSize="10.5" fill="rgb(236 231 219)">
+        <g fontFamily="var(--font-display)" fontSize="10.5" fill="rgb(236 231 219)">
           <line x1={x(80)} y1={y(0.04) - 10} x2={x(500)} y2={y(0.04) - 10} stroke="rgb(236 231 219)" strokeOpacity="0.6" />
-          <text x={(x(80) + x(500)) / 2} y={y(0.04) - 18} textAnchor="middle" letterSpacing="1">PLATEAU 0.04 g²/Hz · 80–500 Hz</text>
+          <text x={(x(80) + x(500)) / 2} y={y(0.04) - 18} textAnchor="middle" letterSpacing="1">Plateau 0.04 g²/Hz · 80–500 Hz</text>
         </g>
       </svg>
       </div>
@@ -103,14 +103,14 @@ export function PowerBudget() {
         </div>
         {/* 3.7 W held peak */}
         <span className="absolute inset-y-[-10px] w-px bg-laser" style={{ left: `${(3.7 / BUDGET) * 100}%` }}>
-          <span className="label absolute -top-6 right-2 whitespace-nowrap !text-laser sm:left-2 sm:right-auto">3.7 W held peak</span>
+          <span className="label absolute -top-6 right-2 whitespace-nowrap !text-laser">3.7 W held peak</span>
         </span>
         {/* 4 W budget */}
         <span className="absolute inset-y-[-10px] right-0 w-px bg-bone">
-          <span className="label absolute right-0 top-full mt-1 whitespace-nowrap !text-bone sm:-top-6 sm:mt-0">4 W budget</span>
+          <span className="label absolute right-0 top-full mt-1 whitespace-nowrap !text-bone">4 W budget</span>
         </span>
       </div>
-      <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-2 sm:mt-6">
+      <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-2">
         {parts.map((p) => (
           <li key={p.k} className="label flex items-center gap-2.5">
             <span className={`inline-block h-2.5 w-2.5 ${p.c}`} />
@@ -187,7 +187,7 @@ export function CostDonut() {
           <div>
             <p className="label">{hover === null ? "Mission budget" : COSTS[hover].k.split(" ·")[0].replace(" ×2", "")}</p>
             <p className="h-display mt-2 text-[2.4rem] leading-none tnum">
-              ${hover === null ? TOTAL : COSTS[hover].v}<span className="serif text-[0.5em] normal-case text-bone-dim">M</span>
+              ${hover === null ? TOTAL : COSTS[hover].v}<span className="text-[0.5em] normal-case text-bone-dim">M</span>
             </p>
             {hover !== null && <p className="label mt-1.5 tnum">{((COSTS[hover].v / TOTAL) * 100).toFixed(1)}%</p>}
           </div>

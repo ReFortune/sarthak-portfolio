@@ -71,7 +71,7 @@ export default function RouteVisual() {
       <div className="pointer-events-none absolute left-4 top-4 md:left-5 md:top-5">
         <p className="label">Mars · low orbit</p>
         <p className="h-display mt-1 text-[clamp(1.3rem,2vw,1.9rem)]">
-          300 km <span className="serif text-[0.62em] text-bone-dim">altitude</span>
+          <span className="normal-case">300 km</span> <span className="normal-case text-[0.62em] text-bone-dim">altitude</span>
         </p>
         <p className="label mt-1 tnum hidden sm:block">Period ≈ 113.4 min</p>
       </div>

@@ -32,11 +32,11 @@ export default function CaseHero({ p }: { p: Project }) {
               <SplitReveal as="h1" afterBoot={false} className="h-display whitespace-nowrap text-[clamp(2.6rem,6.4vw,7.2rem)] !leading-[0.9]" duration={1.4}>
                 {p.code}
               </SplitReveal>
-              <p className="serif mt-5 text-[clamp(1.3rem,2.1vw,2rem)] leading-tight text-bone-dim">{p.name}</p>
+              <p className="mt-5 text-[clamp(1.3rem,2.1vw,2rem)] leading-tight text-bone-dim">{p.name}</p>
               <ul aria-label="Results" className="mt-6 flex md:hidden flex-wrap gap-x-5 gap-y-3 border-y border-bone/10 py-4">
                 {p.metrics.slice(0, 3).map((m) => (
                   <li key={m.label} className="flex items-baseline gap-2.5">
-                    <span className="h-display text-[1.35rem] leading-none text-bone">{m.value}</span>
+                    <span className="h-display normal-case text-[1.35rem] leading-none text-bone">{m.value}</span>
                     <span className="label !leading-snug">{m.label}</span>
                   </li>
                 ))}

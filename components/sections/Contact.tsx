@@ -14,7 +14,7 @@ export default function Contact() {
           label="Contact"
           title={
             <>
-              Let’s build something that <span className="serif">leaves Earth.</span>
+              Let’s build something that leaves Earth.
             </>
           }
           lede={profile.seeking}

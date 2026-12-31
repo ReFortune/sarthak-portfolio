@@ -89,7 +89,7 @@ export const contents: Partial<Record<BeatId, ReactNode>> = {
       eyebrow="About"
       title={
         <>
-          I design the instruments, systems and teams that let us <span className="serif">measure other worlds</span>, from a 40 km balloon to orbit around Mars.
+          I design the instruments, systems and teams that let us measure other worlds, from a 40 km balloon to orbit around Mars.
         </>
       }
       actions={<DossierButton to={{ kind: "about" }}>Who I am</DossierButton>}
@@ -102,7 +102,7 @@ export const contents: Partial<Record<BeatId, ReactNode>> = {
       eyebrow="Canadian Space Agency · LiDAR"
       title={
         <>
-          Every route starts as <span className="serif">a surface.</span>
+          Every route starts as a surface.
         </>
       }
       body="At the CSA I characterised a LiDAR to 1 cm ranging accuracy, then traded four pushbroom configurations for Artemis 4 surface mapping."
@@ -129,7 +129,7 @@ export const contents: Partial<Record<BeatId, ReactNode>> = {
       eyebrow="Route planning"
       title={
         <>
-          Then <span className="serif">the path</span> across it.
+          Then the path across it.
         </>
       }
       body="On this made-up terrain, a planner searches for the cheapest way across and keeps clear of ground steeper than its limit. At the CSA I built the front end of a rover mission-planning tool and explored new ways to plan paths."
@@ -162,7 +162,7 @@ export const contents: Partial<Record<BeatId, ReactNode>> = {
       eyebrow="Leadership"
       title={
         <>
-          Leading <span className="serif">teams</span>
+          Leading teams
         </>
       }
       body="Design teams taught me the other half of engineering: people, budgets and deadlines. As President of York University Steel Bridge I grew the team from 6 to 20 and moved its funding to $35,000 of external sponsorship."
@@ -178,7 +178,7 @@ export const contents: Partial<Record<BeatId, ReactNode>> = {
       eyebrow="Research · HAT-P-18 b"
       title={
         <>
-          A planet, <span className="serif">from starlight</span>
+          A planet, from starlight
         </>
       }
       body={`Nothing but photons from a star about ${research.paper.distanceLy} light-years away: ${research.numbers.frames} CCD frames, one ${research.numbers.transitHours}-hour transit, and a pipeline that turns them into the size of a world.`}
@@ -197,7 +197,7 @@ export const contents: Partial<Record<BeatId, ReactNode>> = {
       eyebrow="Skills"
       title={
         <>
-          Four disciplines, <span className="serif">one system</span>
+          Four disciplines, one system
         </>
       }
       body="Grouped the way a spacecraft is: model it, build it, process its data, and keep every requirement honest. STK sits in two of them."
@@ -212,7 +212,7 @@ export const contents: Partial<Record<BeatId, ReactNode>> = {
       eyebrow="Timeline"
       title={
         <>
-          Mission <span className="serif">timeline</span>
+          Mission timeline
         </>
       }
       body={`Everything on one route: study, two internships, two design teams, ${countWord(projects.length)} projects and a research paper, overlapping the way real schedules do.`}
@@ -226,7 +226,7 @@ export const contents: Partial<Record<BeatId, ReactNode>> = {
         eyebrow={`Résumé · ${profile.resume.edition} · ${profile.resume.pages} pages`}
         title={
           <>
-            The <span className="serif">short</span> version
+            The short version
           </>
         }
         body="Two pages: the work above, in the order a recruiter reads it."
@@ -257,7 +257,7 @@ export const contents: Partial<Record<BeatId, ReactNode>> = {
         Contact
       </p>
       <h2 className="h-display max-w-[48rem] text-balance text-[clamp(1.9rem,min(5.2vw,9vh),5.2rem)] !leading-[0.94]">
-        Let’s build something that <span className="serif">leaves Earth.</span>
+        Let’s build something that leaves Earth.
       </h2>
       <p className="lede mt-6 max-w-[34rem] [@media(max-aspect-ratio:17/20)]:sr-only [@media(max-height:700px)]:mt-3">{profile.seeking}</p>
       <div className="[pointer-events:var(--pe,auto)] mt-8 max-w-full [@media(max-height:700px)]:mt-4">

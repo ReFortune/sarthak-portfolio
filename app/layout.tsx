@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo, Instrument_Serif, Fragment_Mono } from "next/font/google";
+import { Archivo, Fragment_Mono } from "next/font/google";
 import "./globals.css";
 import { profile } from "@/data/profile";
 import Providers from "@/components/core/Providers";
@@ -10,13 +10,6 @@ const display = Archivo({
   variable: "--font-display",
   display: "swap",
   axes: ["wdth"],
-});
-const serif = Instrument_Serif({
-  subsets: ["latin"],
-  variable: "--font-serif",
-  display: "swap",
-  weight: "400",
-  style: ["normal", "italic"],
 });
 const mono = Fragment_Mono({
   subsets: ["latin"],
@@ -86,7 +79,7 @@ const bootScript = `try{var d=document.documentElement;if(sessionStorage.getItem
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${serif.variable} ${mono.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${display.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />
         <noscript>

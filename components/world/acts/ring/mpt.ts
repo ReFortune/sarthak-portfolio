@@ -179,8 +179,8 @@ export function createMpt(ctx: ExhibitContext): Exhibit {
     S,
     pick: { center: [0, TOP + 0.4, 0], radius: 3.3 },
     callouts: [
-      { id: "mpt-safe", text: "START", at: tilted([-SIZE / 2 + u0 * cell, hs[v0 * W + u0] + TOP + 1.0, -SIZE / 2 + v0 * cell]), side: "left" },
-      { id: "mpt-goal", text: "GOAL", at: tilted([-SIZE / 2 + u1 * cell, hs[v1 * W + u1] + TOP + 1.2, -SIZE / 2 + v1 * cell]), side: "right" },
+      { id: "mpt-safe", text: "Start", at: tilted([-SIZE / 2 + u0 * cell, hs[v0 * W + u0] + TOP + 1.0, -SIZE / 2 + v0 * cell]), side: "left" },
+      { id: "mpt-goal", text: "Goal", at: tilted([-SIZE / 2 + u1 * cell, hs[v1 * W + u1] + TOP + 1.2, -SIZE / 2 + v1 * cell]), side: "right" },
     ],
     tick(_t, dt, active) {
       if (active > 0.55 && was <= 0.55) play = 0;
