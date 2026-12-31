@@ -11,16 +11,16 @@ export default function AboutPanel() {
   const b = aboutBeats[i];
   return (
     <div className="p-4">
-      <div className="grid grid-cols-[8.5rem_1fr] items-start gap-4">
+      <div className="grid grid-cols-[12.5rem_1fr] items-start gap-4">
         <figure>
           <PortraitLens src="/assets/about/headshot.jpg" alt={`${profile.name} (${profile.pronouns})`} />
           <figcaption className="label mt-1.5 !text-[0.62rem] [@media(pointer:coarse)]:hidden">Hover to scan</figcaption>
         </figure>
         <dl className="divide-y divide-bone/10 border-y border-bone/10">
           {aboutFacts.slice(0, 3).map(([k, v]) => (
-            <div key={k} className="grid grid-cols-[4.4rem_1fr] gap-3 py-2">
+            <div key={k} className="grid grid-cols-1 gap-0.5 py-2">
               <dt className="label pt-0.5 !text-[0.66rem]">{k}</dt>
-              <dd className="text-[0.8rem] leading-snug text-bone">{v}</dd>
+              <dd className="text-[0.88rem] leading-snug text-bone">{v}</dd>
             </div>
           ))}
         </dl>

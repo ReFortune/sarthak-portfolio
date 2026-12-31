@@ -18,7 +18,7 @@ export default function Research() {
           label="Research"
           title={
             <>
-              A planet, <span className="serif">from starlight</span>
+              A planet, from starlight
             </>
           }
           lede="Nothing but photons from a star ~530 light-years away: 706 CCD frames, one 6-hour transit, and a pipeline that turns them into the size of a world."
@@ -130,7 +130,7 @@ function Bar({ label, km, accent = false }: { label: string; km: number; accent?
     <div>
       <p className="mb-1.5 flex items-baseline justify-between gap-4">
         <span className="label">{label}</span>
-        <span className={`h-display text-[1.2rem] tnum ${accent ? "text-laser" : ""}`}>{km.toLocaleString("en-US")} <span className="serif text-[0.6em] text-bone-dim">km</span></span>
+        <span className={`h-display text-[1.2rem] tnum ${accent ? "text-laser" : ""}`}>{km.toLocaleString("en-US")} <span className="text-[0.6em] normal-case text-bone-dim">km</span></span>
       </p>
       <span className="relative block h-2 bg-bone/10">
         <span className={`absolute inset-y-0 left-0 ${accent ? "bg-laser" : "bg-bone/60"}`} style={{ width: `${(km / AXIS) * 100}%` }} />

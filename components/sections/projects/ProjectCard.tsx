@@ -42,7 +42,7 @@ export default function ProjectCard({ p, index }: { p: Project; index: number })
             <h3 id={`proj-${p.slug}`} className="pc-title h-display text-[clamp(2.7rem,5.4vw,6rem)]">
               {p.code}
             </h3>
-            <p className="serif mt-3 text-[clamp(1.15rem,1.6vw,1.6rem)] leading-tight text-bone-dim">{p.name}</p>
+            <p className="mt-3 text-[clamp(1.15rem,1.6vw,1.6rem)] leading-tight text-bone-dim">{p.name}</p>
 
             <dl className="pc-dl mt-7 grid grid-cols-2 gap-x-6 gap-y-4 border-t border-bone/10 pt-5">
               {[

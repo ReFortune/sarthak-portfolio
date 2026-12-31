@@ -112,9 +112,9 @@ export default function Threshold() {
   }, [boot.done]);
 
   return (
-    <div ref={root} className="wrap relative flex h-full flex-col-reverse justify-between pb-[clamp(2.75rem,5vw,4.25rem)] pt-[clamp(6rem,13vh,8.5rem)] [@media(max-height:700px)]:pt-[4.75rem]">
+    <div ref={root} className="wrap relative flex h-full flex-col-reverse justify-between pb-[clamp(2.75rem,5vw,4.25rem)] md:pb-[clamp(3.75rem,5vw,4.25rem)] pt-[clamp(6rem,13vh,8.5rem)] [@media(max-height:700px)]:pt-[4.75rem]">
       {/* the name: first in the DOM for semantics, drawn at the bottom of the frame */}
-      <div ref={nameWrap} className="[pointer-events:var(--pe,auto)] w-full overflow-hidden pb-[0.04em] pt-2">
+      <div ref={nameWrap} className="[pointer-events:var(--pe,auto)] w-full shrink-0 overflow-hidden pb-[0.04em] pt-2">
         <h1 ref={nameRef} aria-label={profile.name} className="name h-display inline-block whitespace-nowrap text-bone" style={{ letterSpacing: "-0.04em", lineHeight: 0.86 }}>
           {NAME_WORDS.map((word, wi) => (
             <span key={word} className="word block whitespace-nowrap sm:inline-block">
@@ -129,7 +129,7 @@ export default function Threshold() {
         </h1>
       </div>
 
-      <div className="max-w-[50rem] dock:max-w-[min(50rem,calc(100%-27rem))]">
+      <div className="max-w-[62rem] dock:max-w-[min(62rem,calc(100%-27rem))]">
         <div className="hero-fade mb-6 space-y-2 sm:mb-8">
           <p className="label label-strong text-balance !text-[0.8rem] !leading-relaxed !text-bone sm:!text-[0.85rem]">
             <span className="mr-3 inline-block h-1.5 w-1.5 shrink-0 -translate-y-px rounded-full bg-laser [animation:blink_1.4s_infinite]" />
@@ -143,10 +143,10 @@ export default function Threshold() {
           </p>
         </div>
 
-        <SplitReveal as="h2" split="lines" afterBoot stagger={0.12} className="h-display text-[clamp(2.1rem,min(5.5vw,9.5vh),5.9rem)] !leading-[0.92]">
+        <SplitReveal as="h2" split="lines" afterBoot stagger={0.12} className="h-display text-[clamp(2.1rem,min(5.5vw,9.5vh),5.9rem)] !leading-[0.92] max-xl:dock:text-[clamp(2.1rem,min(4.8vw,9.5vh),5.9rem)]">
           {profile.hook.lead}
           <br />
-          <span className="serif text-[1.08em] normal-case tracking-[-0.02em]">
+          <span className="sm:whitespace-nowrap">
             {profile.hook.accent}
             <span className="text-laser">.</span>
           </span>
@@ -154,7 +154,7 @@ export default function Threshold() {
 
         <p className="hero-fade lede mt-6 max-w-[34rem] sm:mt-8 [@media(max-height:700px)]:hidden">{profile.tagline}</p>
 
-        <div className="[pointer-events:var(--pe,auto)] hero-fade mt-8 flex flex-wrap items-center gap-3 sm:mt-10 [@media(max-height:700px)]:mt-5">
+        <div className="[pointer-events:var(--pe,auto)] hero-fade mt-8 flex flex-wrap items-center gap-3 sm:mt-10 [@media(max-height:800px)]:mt-5">
           <Magnetic strength={0.22}>
             <a href="#profile" className="btn btn--solid">
               Begin <span aria-hidden="true" className="arrow">↓</span>
@@ -165,9 +165,6 @@ export default function Threshold() {
               Résumé <span aria-hidden="true" className="arrow">↓</span>
             </a>
           </Magnetic>
-          <TLink href="/archive" label="Archive" className="label link inline-flex min-h-11 items-center !text-bone">
-            Archive →
-          </TLink>
         </div>
       </div>
 

@@ -57,7 +57,7 @@ export default function NovaCase() {
         ]}
       />
 
-      <CaseSection n="01" label="The brief" title={<>Seeing through the <span className="serif">noise</span></>}>
+      <CaseSection n="01" label="The brief" title={<>Seeing through the noise</>}>
         <div className="grid gap-10 lg:grid-cols-12">
           <Reveal className="lg:col-span-7" selector="p" stagger={0.12}>
             <div className="space-y-6">
@@ -96,7 +96,7 @@ export default function NovaCase() {
         </div>
       </CaseSection>
 
-      <CaseSection n="02" label="My role" title={<>Project &amp; <span className="serif">systems lead</span></>}>
+      <CaseSection n="02" label="My role" title={<>Project &amp; systems lead</>}>
         <NumberedList
           items={[
             { title: "Lead the team", body: p.bullets[0] },
@@ -107,7 +107,7 @@ export default function NovaCase() {
         />
       </CaseSection>
 
-      <CaseSection n="03" label="Architecture" title={<>Six subsystems, <span className="serif">one traceable payload</span></>}>
+      <CaseSection n="03" label="Architecture" title={<>Six subsystems, one traceable payload</>}>
         <Reveal selector="[data-sub]" stagger={0.08}>
           <div className="grid gap-px bg-bone/10 sm:grid-cols-2 lg:grid-cols-3">
             {subsystems.map((s, i) => (
@@ -123,7 +123,7 @@ export default function NovaCase() {
         </Reveal>
       </CaseSection>
 
-      <CaseSection n="04" label="Qualification" title={<>Random vibration, <span className="serif">analysed</span></>}>
+      <CaseSection n="04" label="Qualification" title={<>Random vibration, analysed</>}>
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-7">
             <Reveal>
@@ -170,7 +170,7 @@ export default function NovaCase() {
         </div>
       </CaseSection>
 
-      <CaseSection n="05" label="Power" title={<>Staying under <span className="serif">four watts</span></>}>
+      <CaseSection n="05" label="Power" title={<>Staying under four watts</>}>
         <div className="max-w-4xl pt-6">
           <Reveal>
             <PowerBudget />
@@ -178,11 +178,11 @@ export default function NovaCase() {
         </div>
       </CaseSection>
 
-      <CaseSection n="06" label="Figures" title={<>From the <span className="serif">report</span></>}>
+      <CaseSection n="06" label="Figures" title={<>From the report</>}>
         <FigureGallery items={figures} />
       </CaseSection>
 
-      <CaseSection n="07" label="Retrospective" title={<>What didn’t go <span className="serif">to plan</span></>}>
+      <CaseSection n="07" label="Retrospective" title={<>What didn’t go to plan</>}>
         <Reveal selector="[data-dev]" stagger={0.09}>
           <div className="grid gap-px bg-bone/10 md:grid-cols-2 lg:grid-cols-3">
             {deviations.map((d, i) => (
@@ -204,7 +204,7 @@ export default function NovaCase() {
         </Reveal>
       </CaseSection>
 
-      <CaseSection n="08" label="Documents" title={<>Read the <span className="serif">source</span></>}>
+      <CaseSection n="08" label="Documents" title={<>Read the source</>}>
         <Documents
           docs={[
             {

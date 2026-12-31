@@ -12,7 +12,7 @@ export default function NotFound() {
           Error 404 · No return
         </p>
         <h1 className="h-display text-[clamp(4rem,17vw,16rem)] !leading-[0.82]">
-          Signal <span className="serif">lost</span>
+          Signal lost
         </h1>
         <p className="lede mx-auto mt-8 max-w-md">
           The scan line reached the edge of the map — there is nothing at this address. Let’s get you back to known terrain.

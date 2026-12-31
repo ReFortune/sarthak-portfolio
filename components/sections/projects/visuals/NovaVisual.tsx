@@ -72,7 +72,7 @@ export default function NovaVisual({ compact = false }: { compact?: boolean }) {
   }, []);
 
   return (
-    <div ref={root} className={`grid h-full ${compact ? "grid-cols-[minmax(0,0.5fr)_minmax(0,1.5fr)]" : "grid-cols-[minmax(0,0.6fr)_minmax(0,1.4fr)] sm:grid-cols-[minmax(0,0.85fr)_minmax(0,1.35fr)]"}`}>
+    <div ref={root} className={`grid h-full ${compact ? "grid-cols-[minmax(0,0.42fr)_minmax(0,1.58fr)]" : "grid-cols-[minmax(0,0.6fr)_minmax(0,1.4fr)] sm:grid-cols-[minmax(0,0.85fr)_minmax(0,1.35fr)]"}`}>
       {/* ── altitude column ── */}
       <div className="relative border-r border-bone/10">
         <svg viewBox="0 0 300 700" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full" role="img" aria-label="Balloon ascending from the ground to 40 kilometres; the sky darkens and stars appear with altitude">
@@ -106,9 +106,9 @@ export default function NovaVisual({ compact = false }: { compact?: boolean }) {
             return (
               <g key={k}>
                 <line x1="18" y1={y} x2="34" y2={y} stroke="rgb(236 231 219)" strokeOpacity="0.5" />
-                <text x="42" y={y + 3.5} className="max-sm:hidden" fill="rgb(236 231 219)" fillOpacity="0.6" fontSize="12" fontFamily="var(--font-mono)" letterSpacing="0.8">
+                {!compact && <text x="42" y={y + 3.5} className="max-sm:hidden" fill="rgb(236 231 219)" fillOpacity="0.6" fontSize="12" fontFamily="var(--font-display)" letterSpacing="0.8">
                   {k} km
-                </text>
+                </text>}
               </g>
             );
           })}
@@ -155,7 +155,7 @@ export default function NovaVisual({ compact = false }: { compact?: boolean }) {
             </svg>
             <div className="absolute inset-0 grid place-items-center text-center">
               <div>
-                <p className={`h-display text-[1.45rem] leading-none ${compact ? "" : "sm:text-[1.9rem] md:text-[2.2rem]"}`}>3.7<span className="serif text-[0.5em] text-bone-dim"> W</span></p>
+                <p className={`h-display text-[1.45rem] leading-none ${compact ? "" : "sm:text-[1.9rem] md:text-[2.2rem]"}`}>3.7<span className="text-[0.5em] text-bone-dim"> W</span></p>
                 <p className="label mt-1.5">of 4 W</p>
               </div>
             </div>
@@ -169,20 +169,19 @@ export default function NovaVisual({ compact = false }: { compact?: boolean }) {
           </div>
         </div>
 
-        <div className="grid min-h-0 flex-1 grid-cols-2 grid-rows-2 gap-px bg-bone/10">
-          <Fig src="/assets/projects/nova/fem-displacement.webp" alt="Finite-element displacement plot of the camera mount under a 10 G load" cap="FEM · 10 G · < 0.1 mm" />
+        <div className="grid min-h-0 flex-1 grid-cols-2 grid-rows-[1.35fr_1fr] gap-px bg-bone/10">
+          <Fig className="col-span-2" src="/assets/projects/nova/machined-mount.webp" alt="The machined aluminium camera mount, photographed in hand" cap="Machined Al 6061 mount" cover />
           <Fig src="/assets/projects/nova/cad-side.webp" alt="CAD side view of the payload: a camera on a 45 degree aluminium bracket beside the BeagleBone Black" cap="CAD · 45° camera mount" />
-          <Fig src="/assets/projects/nova/machined-mount.webp" alt="The machined aluminium camera mount, photographed in hand" cap="Machined Al 6061 mount" cover />
-          <Fig src="/assets/projects/nova/power-architecture.webp" alt="Power and data architecture block diagram: gondola supply, DC/DC converters, PDU and payload rails" cap="Power architecture · 5 V" />
+          <Fig src="/assets/projects/nova/fem-displacement.webp" alt="Finite-element displacement plot of the camera mount under a 10 G load" cap="FEM · 10 G · < 0.1 mm" />
         </div>
       </div>
     </div>
   );
 }
 
-function Fig({ src, alt, cap, cover = false }: { src: string; alt: string; cap: string; cover?: boolean }) {
+function Fig({ src, alt, cap, cover = false, className = "" }: { className?: string; src: string; alt: string; cap: string; cover?: boolean }) {
   return (
-    <figure className="flex min-h-0 flex-col bg-ink p-2 md:p-2.5">
+    <figure className={`flex min-h-0 flex-col bg-ink p-2 md:p-2.5 ${className}`}>
       <div className="paper-fig relative min-h-0 flex-1">
         <Image src={src} alt={alt} fill sizes="(min-width: 1024px) 22vw, 45vw" className={cover ? "object-cover" : "object-contain p-1.5"} />
       </div>

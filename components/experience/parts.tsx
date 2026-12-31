@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { dockStore, dossierStore, foldStore, type DossierRef } from "@/lib/world-store";
 import { openSheet } from "./sheet";
 
-/* Small pieces the beats are made of, in the site's own idiom: mono labels, expanded display type, a serif italic. */
+/* Small pieces the beats are made of, in the site's own idiom: plain labels and expanded display type. */
 
 type Fig = { value: string; label: string };
 
@@ -53,7 +53,7 @@ export function Copy({
               <div key={f.label} className={i >= 2 ? "hidden sm:block" : ""}>
                 <dt className="sr-only">{f.label}</dt>
                 <dd className="flex items-baseline gap-3">
-                  <span className={`h-display whitespace-nowrap text-[clamp(1.7rem,3vw,2.6rem)] text-bone ${d("dock:text-[clamp(1.35rem,1.9vw,1.8rem)]")}`}>{f.value}</span>
+                  <span className={`h-display whitespace-nowrap normal-case text-[clamp(1.7rem,3vw,2.6rem)] text-bone ${d("dock:text-[clamp(1.35rem,1.9vw,1.8rem)]")}`}>{f.value}</span>
                   <span className="label max-w-[9.5rem] !leading-snug" aria-hidden="true">{f.label}</span>
                 </dd>
               </div>

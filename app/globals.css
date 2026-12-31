@@ -141,8 +141,8 @@ html.lenis body {
 
 /* ──────────────────────────────────────────────────────────────────────────
    TYPE SYSTEM
-   Archivo (variable width + weight) for display & body, Instrument Serif
-   italics for emphasis, Fragment Mono for instrument labels.
+   Archivo (variable width + weight) for everything people read; Fragment Mono for
+   live number readouts only.
    ────────────────────────────────────────────────────────────────────────── */
 .h-display {
   font-family: var(--font-display), system-ui, sans-serif;
@@ -159,21 +159,11 @@ html.lenis body {
   letter-spacing: -0.028em;
   line-height: 1.02;
 }
-.serif {
-  font-family: var(--font-serif), Georgia, serif;
-  font-style: italic;
-  font-weight: 400;
-  font-variation-settings: normal;
-  text-transform: none;
-  letter-spacing: -0.012em;
-  font-size: 1.06em;
-}
 .label {
-  font-family: var(--font-mono), ui-monospace, monospace;
-  font-size: 0.75rem;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 0.82rem;
   line-height: 1.4;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0;
   color: rgb(var(--bone-dim));
   font-variation-settings: normal;
 }
@@ -262,12 +252,10 @@ html.lenis body {
   padding: 0.95rem 1.5rem;
   border-radius: 999px;
   border: 1px solid rgb(var(--bone) / 0.3);
-  font-family: var(--font-mono), ui-monospace, monospace;
-  font-size: 0.75rem;
-  font-weight: 500;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 560;
   line-height: 1;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
   white-space: nowrap;
   overflow: hidden;
   isolation: isolate;
@@ -331,10 +319,8 @@ html.lenis body {
   padding: 0.4rem 0.75rem;
   border-radius: 999px;
   border: 1px solid rgb(var(--bone) / 0.2);
-  font-family: var(--font-mono), ui-monospace, monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 0.8rem;
   color: rgb(var(--bone-dim));
   white-space: nowrap;
 }
@@ -476,10 +462,8 @@ input[type="range"].slider::-moz-range-thumb {
   padding: 0 1rem;
   background: rgb(var(--laser));
   color: rgb(var(--ink));
-  font-family: var(--font-mono), monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 0.9rem;
   transform: translateY(-200%);
   transition: transform 0.3s var(--ease-out);
 }
@@ -607,11 +591,9 @@ html:not(.has-cursor) .cursor {
   border-radius: 50%;
   background: rgb(var(--laser));
   color: rgb(var(--ink));
-  font-family: var(--font-mono), monospace;
-  font-size: 0.68rem;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 0.82rem;
   font-style: normal;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   transform: scale(0);
   transition: transform 0.5s var(--ease-out);
 }
@@ -632,9 +614,8 @@ html:not(.has-cursor) .cursor {
   background: rgb(var(--ink) / 0.86);
   border: 1px solid rgb(var(--bone) / 0.2);
   border-radius: 3px;
-  font-family: var(--font-mono), monospace;
-  font-size: 0.62rem;
-  letter-spacing: 0.1em;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 0.72rem;
   color: rgb(var(--laser));
   white-space: nowrap;
   opacity: 0;
@@ -765,7 +746,7 @@ html[data-booted="1"] .preloader {
   padding: 2px 6px;
   background: rgb(var(--ink) / 0.72);
   border: 1px solid rgb(var(--laser) / 0.55);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-display), system-ui, sans-serif;
   line-height: 1.25;
   white-space: nowrap;
   will-change: transform;
@@ -779,8 +760,6 @@ html[data-booted="1"] .preloader {
 }
 .lab-label span {
   font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: rgb(var(--bone-dim));
 }
 
@@ -856,11 +835,9 @@ html[data-booted="1"] .preloader {
   display: flex;
   align-items: center;
   gap: 0;
-  font-family: var(--font-mono), ui-monospace, monospace;
-  font-size: 0.66rem;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 0.78rem;
   line-height: 1.2;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   white-space: nowrap;
   color: rgb(var(--bone) / 0.92);
   will-change: transform, opacity;
@@ -893,12 +870,12 @@ html[data-booted="1"] .preloader {
 .wl[data-side="bottom"] .wl-text { padding-top: 0.2rem; }
 
 /* a heading for a group of stars */
-.wl-cluster { font-size: 0.7rem; letter-spacing: 0.22em; color: rgb(var(--laser)); }
+.wl-cluster { font-size: 0.86rem; font-weight: 600; color: rgb(var(--laser)); }
 .wl-cluster .wl-pin,
 .wl-cluster .wl-line { display: none; }
 
 /* a star's name: quieter, no pin */
-.wl-tag.wl-star { color: rgb(var(--bone-dim)); font-size: 0.6rem; letter-spacing: 0.1em; }
+.wl-tag.wl-star { color: rgb(var(--bone-dim)); font-size: 0.74rem; }
 .wl-star .wl-pin,
 .wl-star .wl-line { display: none; }
 .wl-star .wl-text { white-space: normal; max-width: 7.4rem; line-height: 1.25; }
@@ -930,9 +907,7 @@ html[data-booted="1"] .preloader {
 .wl-year .wl-items {
   display: block;
   white-space: pre-line;
-  font-size: 0.6rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.72rem;
   color: rgb(var(--bone-dim));
 }
 

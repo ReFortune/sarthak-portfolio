@@ -91,8 +91,8 @@ export function createChiron(ctx: ExhibitContext): Exhibit {
     S,
     pick: { center: [0, 1.1, 0], radius: 3.8 },
     callouts: [
-      { id: "chiron-line", text: "LINE SENSOR", at: [0, 0.22, 0.6], side: "right" },
-      { id: "chiron-room", text: "ROOM", at: [DOORS[1], 2.6, -DEPTH / 2], side: "left" },
+      { id: "chiron-line", text: "Line sensor", at: [0, 0.22, 0.6], side: "right" },
+      { id: "chiron-room", text: "Room", at: [DOORS[1], 2.6, -DEPTH / 2], side: "left" },
     ],
     tick(t, _dt, active) {
       const p = posAt(t * 0.9);

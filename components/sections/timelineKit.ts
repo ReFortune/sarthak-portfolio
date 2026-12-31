@@ -12,7 +12,7 @@ export const kindStyle: Record<TimelineKind, { bar: string; label: string }> = {
   work: { bar: "bg-laser", label: "Internship" },
   project: { bar: "bg-ice", label: "Project" },
   leadership: { bar: "bg-bone/80", label: "Leadership" },
-  research: { bar: "bg-ice", label: "Research" },
+  research: { bar: "bg-[#c9a45c]", label: "Research" },
 };
 
 export const pct = (y: number) => `${(((y - D0) / SPAN) * 100).toFixed(3)}%`;

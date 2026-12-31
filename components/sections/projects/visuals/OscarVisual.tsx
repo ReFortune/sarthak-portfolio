@@ -140,7 +140,7 @@ export default function OscarVisual({ stacked = false }: { stacked?: boolean }) 
       // grid
       pctx.strokeStyle = "rgba(236,231,219,0.08)";
       pctx.lineWidth = 1;
-      pctx.font = `11px var(--font-mono), monospace`;
+      pctx.font = `11px ${getComputedStyle(pctx.canvas).fontFamily}`;
       pctx.fillStyle = "rgba(163,160,148,0.9)";
       pctx.textAlign = "center";
       for (const l of [400, 450, 500, 550, 600, 650, 700]) {
@@ -182,7 +182,7 @@ export default function OscarVisual({ stacked = false }: { stacked?: boolean }) 
       pctx.strokeStyle = "rgb(255,120,80)"; pctx.lineWidth = 1.8; pctx.stroke(path);
 
       // band markers
-      pctx.font = `11px var(--font-mono), monospace`;
+      pctx.font = `11px ${getComputedStyle(pctx.canvas).fontFamily}`;
       BANDS.forEach((b) => {
         const x = X(b), y = Y(reflect(b, c));
         pctx.strokeStyle = "rgba(236,231,219,0.22)"; pctx.lineWidth = 1; pctx.setLineDash([2, 3]);

@@ -45,7 +45,14 @@ export default function Labels({ source }: { source: () => Label[] }) {
           host.appendChild(el);
           els.set(l.id, el);
         }
-        el.style.transform = `translate3d(${l.x.toFixed(1)}px, ${l.y.toFixed(1)}px, 0)`;
+        // on a phone a tag near the edge moves in, so its words are never cut off
+        let x = l.x;
+        if (narrow) {
+          const w = el.offsetWidth, side = el.dataset.side, pad = 12;
+          const left = l.kind === "year" || side === "top" || side === "bottom" ? w / 2 : side === "left" ? w : 0;
+          x = Math.max(pad + left, Math.min(host.clientWidth - pad - (w - left), x));
+        }
+        el.style.transform = `translate3d(${x.toFixed(1)}px, ${l.y.toFixed(1)}px, 0)`;
         el.style.opacity = alpha.toFixed(2);
         if (l.kind === "year") {
           const big = el.firstElementChild as HTMLElement, items = el.lastElementChild as HTMLElement;

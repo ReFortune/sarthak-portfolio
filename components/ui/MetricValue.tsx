@@ -1,5 +1,5 @@
 /**
- * Renders "40 km" as a display-caps number with a lowercase serif unit.
+ * Renders "40 km" as a display-caps number with a smaller lowercase unit.
  * Only splits when the value *ends* in a pure-letter unit after a number
  * ("7 yr", "<500 g", "3.7 W"); identifiers like "ESP32", "CDR", "$35,000" stay intact.
  */
@@ -11,7 +11,7 @@ export default function MetricValue({ value, className = "" }: { value: string; 
   return (
     <span className={`whitespace-nowrap ${className}`}>
       {num}
-      <span className="serif ml-[0.12em] text-[0.52em] normal-case tracking-normal text-bone-dim">{unit}</span>
+      <span className="ml-[0.12em] text-[0.52em] normal-case tracking-normal text-bone-dim">{unit}</span>
     </span>
   );
 }

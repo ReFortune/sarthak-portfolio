@@ -92,8 +92,8 @@ export function createOscar(ctx: ExhibitContext): Exhibit {
     S,
     pick: { center: [0, CY, 0], radius: 3.4 },
     callouts: [
-      { id: "oscar-spec", text: "SPECTROMETER", at: [specBase.x, specBase.y + 1.5, 0], side: "right" },
-      { id: "oscar-bloom", text: "ALGAL BLOOM", at: [-R * 0.9, CY - R * 0.4, R * 0.5], side: "left" },
+      { id: "oscar-spec", text: "Spectrometer", at: [specBase.x, specBase.y + 1.5, 0], side: "right" },
+      { id: "oscar-bloom", text: "Algal bloom", at: [-R * 0.9, CY - R * 0.4, R * 0.5], side: "left" },
     ],
     tick(t, dt) {
       const spin = t * 0.09;

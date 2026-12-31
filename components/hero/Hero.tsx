@@ -175,7 +175,7 @@ export default function Hero() {
       data-section="top"
       data-cursor="scan"
       aria-label="Introduction"
-      className="relative h-[max(100svh,700px)] w-full overflow-hidden bg-ink"
+      className="relative h-[max(100svh,700px)] md:h-[max(100svh,600px)] w-full overflow-hidden bg-ink"
     >
       {/* static fallback: only visible if WebGL is unavailable (the terrain canvas is opaque) */}
       <div
@@ -192,9 +192,9 @@ export default function Hero() {
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(70%_60%_at_14%_36%,rgb(var(--ink)/0.55)_0%,rgb(var(--ink)/0.2)_45%,transparent_70%)]" />
       <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-[40%] bg-gradient-to-t from-ink via-ink/55 to-transparent" />
 
-      <div ref={content} className="wrap relative z-10 flex h-full flex-col-reverse justify-between pb-[clamp(2.75rem,5vw,4.25rem)] pt-[clamp(6rem,13vh,8.5rem)]">
+      <div ref={content} className="wrap relative z-10 flex h-full flex-col-reverse justify-between pb-[clamp(2.75rem,5vw,4.25rem)] md:pb-[clamp(3.75rem,5vw,4.25rem)] pt-[clamp(6rem,13vh,8.5rem)] [@media(max-height:800px)]:pt-[6.25rem]">
         {/* the name — first in DOM for semantics, visually anchored to the bottom */}
-        <div ref={nameWrap} className="w-full overflow-hidden pb-[0.04em] pt-2">
+        <div ref={nameWrap} className="w-full shrink-0 overflow-hidden pb-[0.04em] pt-2">
           <h1
             ref={nameRef}
             aria-label={profile.name}
@@ -216,7 +216,7 @@ export default function Hero() {
 
         <div className="grid items-start gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <div className="hero-fade mb-6 space-y-2 sm:mb-8">
+            <div className="hero-fade mb-6 space-y-2 sm:mb-8 [@media(max-height:800px)]:mb-4">
               <p className="label label-strong text-balance !text-[0.8rem] !leading-relaxed !text-bone sm:!text-[0.85rem]">
                 <span className="mr-3 inline-block h-1.5 w-1.5 shrink-0 -translate-y-px rounded-full bg-laser [animation:blink_1.4s_infinite]" />
                 {profile.role}<span className="mx-2 hidden text-bone-mute sm:inline">·</span><br className="sm:hidden" />{profile.org}
@@ -230,14 +230,14 @@ export default function Hero() {
               </p>
             </div>
 
-            <SplitReveal as="h2" split="lines" afterBoot stagger={0.12} className="h-display text-[clamp(2.1rem,5.5vw,5.9rem)] !leading-[0.92]">
+            <SplitReveal as="h2" split="lines" afterBoot stagger={0.12} className="h-display text-[clamp(2.1rem,5.5vw,5.9rem)] !leading-[0.92] lg:text-[clamp(2.1rem,4.7vw,5.2rem)]">
               {profile.hook.lead}<br />
-              <span className="serif text-[1.08em] normal-case tracking-[-0.02em]">{profile.hook.accent}<span className="text-laser">.</span></span>
+              <span className="sm:whitespace-nowrap">{profile.hook.accent}<span className="text-laser">.</span></span>
             </SplitReveal>
 
-            <p className="hero-fade lede mt-6 max-w-[34rem] sm:mt-8">{profile.tagline}</p>
+            <p className="hero-fade lede mt-6 max-w-[34rem] sm:mt-8 [@media(max-height:800px)]:mt-4 [@media(max-height:700px)]:hidden">{profile.tagline}</p>
 
-            <div ref={ctaRef} className="hero-fade mt-8 flex flex-wrap items-center gap-3 sm:mt-10">
+            <div ref={ctaRef} className="hero-fade mt-8 flex flex-wrap items-center gap-3 sm:mt-10 [@media(max-height:800px)]:mt-5">
               <Magnetic strength={0.22}>
                 <a href="#projects" className="btn btn--solid">
                   See the work <span aria-hidden="true" className="arrow">↓</span>

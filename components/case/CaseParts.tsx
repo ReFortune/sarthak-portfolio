@@ -127,7 +127,7 @@ export function NextProject({ current }: { current: string }) {
             {next.code}
           </span>
           <span className="mt-8 flex flex-wrap items-end justify-between gap-6">
-            <span className="serif max-w-2xl text-[clamp(1.2rem,2vw,1.8rem)] leading-tight text-bone-dim">{next.name}</span>
+            <span className="max-w-2xl text-[clamp(1.2rem,2vw,1.8rem)] leading-tight text-bone-dim">{next.name}</span>
             <span className="btn btn--solid pointer-events-none">
               Open <span aria-hidden="true" className="arrow">↗</span>
             </span>
